@@ -1,0 +1,31 @@
+[project]
+name = "goit-algo-hw-08"
+version = "0.1.0"
+description = "Домашнє завдання до тем 7 та 8"
+
+authors = [
+    {name = "youry07",email = "youry@ukr.net"}
+]
+
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    
+]
+
+[project.scripts]
+main12 = "j01.main12:main"
+main3 = "j01.main3:main"
+
+[tool.poetry]
+packages = [{include = "j01", from = "."}]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.5"
+black = "^25.1.0"
+flake8 = "^7.2.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
